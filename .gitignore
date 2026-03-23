@@ -13,7 +13,7 @@ build/
 *.so
 *.o
 *.dylib
-execution/orderbook*.so
+build/
 
 # Virtual environments
 venv/
